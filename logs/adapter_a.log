@@ -1,0 +1,7 @@
+22:49:44 INFO settings: base=Qwen/Qwen2.5-1.5B-Instruct train=train_core.jsonl val=val.jsonl out=adapter_a epochs=3 lr=0.0002 r=16 seed=42
+22:49:52 INFO train examples: 468, validation examples: 83
+22:51:30 INFO settings: base=Qwen/Qwen2.5-1.5B-Instruct train=train_core.jsonl val=val.jsonl out=adapter_a epochs=3 lr=0.0002 r=16 seed=42
+22:51:35 INFO train examples: 468, validation examples: 83
+22:54:16 INFO best checkpoint (lowest validation loss): adapter_a_ckpt/checkpoint-90
+22:54:17 INFO saved adapter_a_loss.png
+22:54:17 INFO done, adapter saved to adapter_a

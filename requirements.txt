@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+trl
+bitsandbytes
+accelerate
+datasets
+scikit-learn
+matplotlib
+huggingface_hub
+google-genai

@@ -1,0 +1,56 @@
+﻿text,label,ok (y/n)
+كود الخصم مبيتطبقش وبيحسب عليا السعر كامل,payment_problem,y
+هو في برنامج نقاط أو ولاء؟,other,y
+اتل بيا مندوب المبيعات وضحك عليا في المواصفات,complaint,y
+الأوردر المفروض يوصل ميعاد معين وعدى من غير ما يجي,delivery_delay,y
+ازيكم يا جماعة,other,y
+اشتريت سماعة بـ 1200 جنيه وجت بتقطع في الصوت، رجعتها للمندوب من اسبوعين وقالولي الفلوس هترجع في 5 ايام وبرضو لسه مفيش حاجة وصلتني,refund,y
+انا زهقت من الوعود الكدابة بتاعتكم,complaint,y
+"hi, I'm a student and I wanted to ask if you offer any student discounts or if there is a newsletter where I can follow upcoming sales and promotions",other,y
+عايز أسجل شركتي كمورد عندكم,other,y
+التطبيق بيقولي 'تم تعليق الحساب' ليه؟,account_locked,y
+دخلت الباسورد غلط تلات مرات والحساب اتقفل، أعمل ايه,account_locked,y
+ممكن رقم التليفون بتاعكم؟,other,y
+دوست على تأكيد بالغلط، لغيه بسرعة,cancel_order,y
+ممكن ارسل لكم سيرتي الذاتية؟,other,y
+الحساب اتعلق بعد كذا محاولة دخول غلط,account_locked,y
+3ayez asterged el floos bta3et el order,refund,y
+msh la2y zorar elgha2 el talab fel app,cancel_order,y
+how do I cancel an order after payment?,cancel_order,y
+المندوب رمى الطلب قدام الباب ومشي,complaint,y
+رقم التتبع مبيشتغلش ومش عارف الاوردر فين,delivery_delay,y
+هو الأوردر هيوصل قبل العيد ولا لأ؟ متأخر أوي,delivery_delay,y
+ممكن تعرفوني بنفسكم؟ بتبيعوا إيه بالظبط؟,other,y
+قررت مش هشتري المنتج، ألغوا الأوردر,cancel_order,y
+رصيد المحفظة اتخصم والطلب اتلغى لوحده,payment_problem,y
+اتسحب مني المبلغ بس الاوردر مش موجود في حسابي,payment_problem,y
+ragga3t el montag w mesh la2y el refund,refund,y
+رجعت الطلب من ١٠ ايام ومفيش اي اشعار بالاسترداد,refund,y
+كام ذاكرة التخزين في الجهاز ده؟,product_question,y
+ana mesh laa2y ay ta7dees 3ala el shehna,delivery_delay,y
+is the faric breathable?,product_question,y
+ينفع الغي الطلب بعد ما الشحنة خرجت؟,cancel_order,y
+el talab met2a5er awy mesh wasel lehad dilwa2ty,delivery_delay,y
+رفضتوا ترجعوا لي فلوسي بحجة ان المنتج مفتوح، وده مش صح,refund,y
+موقعكم بيهنج وبيضيع الأوردرات، حاجة مش مقبولة,complaint,y
+ana mestany el order men esbo3een,delivery_delay,y
+ازاي اغير الايميل المربوط بحسابي لو مش قادر ادخل؟,account_locked,y
+is the refund going back to my card or the wallet?,refund,y
+عايز أرجّع الموبايل وآخد فلوسي,refund,y
+"the item was defective, can I get a refund?",refund,y
+el app by2olly account blocked leih keda?,account_locked,y
+الطلب لسه ماخرجش، ممكن تلغوه؟,cancel_order,y
+el card bytrefed w feeh rased kfaya,payment_problem,y
+عايز رقم المرجع بتاع الاسترداد علشان اتابع مع البنك,refund,y
+fe daman 3ala el tv da? kam sana?,product_question,y
+أنا عايز refund لو سمحت,refund,y
+el tracking waa2ef men yomeen,delivery_delay,y
+عايز refund للأوردر ده لأنه وصل متكسر,refund,y
+the promo code isn't applying at checkout,payment_problem,y
+payment keeps failing even though my card is fine,payment_problem,y
+"msh 3arf a3mel reset lel password, el link mesh byegy",account_locked,y
+ده نصب، الإعلان قال حاجة والمنتج حاجة تانية,complaint,y
+what are your working hours on holidays?,other,y
+التطبيق بيطلب مني تحقق بخطوتين ومعييش الموبايل القديم,account_locked,y
+مساء الخير، عايز اسأل على حاجة بسيطة,other,y
+بحاول أسجل دخول من اللابتوب وبيطلعلي كابتشا مبتخلصش,account_locked,y

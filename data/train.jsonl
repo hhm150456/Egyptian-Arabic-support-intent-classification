@@ -1,0 +1,551 @@
+{"text": "حسابي اتقفل بعد ما غيرت الباسورد", "label": "account_locked"}
+{"text": "I want my money back please", "label": "refund"}
+{"text": "الحساب اتعلق بعد كذا محاولة دخول غلط", "label": "account_locked"}
+{"text": "el gawda sayea awy w mesh zay ma e3lantom", "label": "complaint"}
+{"text": "رجّعت الطلب للمندوب إمبارح، فين الفلوس؟", "label": "refund"}
+{"text": "اتخصم مني زيادة عن سعر المنتج", "label": "payment_problem"}
+{"text": "الأوردر ده غلط، كنسلوه وأنا هعمل واحد جديد", "label": "cancel_order"}
+{"text": "payment failed but money was deducted", "label": "payment_problem"}
+{"text": "I placed an order by mistake, how do I cancel it?", "label": "cancel_order"}
+{"text": "رصيد المحفظة اتخصم والطلب اتلغى لوحده", "label": "payment_problem"}
+{"text": "الأوردر لسه ماوصلش وده بقاله أسبوع", "label": "delivery_delay"}
+{"text": "عملت الدفع ومجاتليش رسالة تأكيد", "label": "payment_problem"}
+{"text": "عملت تحويل بنكي ومحدش أكد الدفع", "label": "payment_problem"}
+{"text": "المنتج اتعطل بعد يومين بس، إيه الاستهبال ده؟", "label": "complaint"}
+{"text": "shehnet el talab t2'arabt aktar men el mo2'ad", "label": "delivery_delay"}
+{"text": "hello", "label": "other"}
+{"text": "hi, are you a bot?", "label": "other"}
+{"text": "هل في تطبيق للموبايل؟", "label": "other"}
+{"text": "المنتج مش زي الصورة وعايز فلوسي", "label": "refund"}
+{"text": "الموبايل ده بيدعم 5G؟", "label": "product_question"}
+{"text": "هو انتوا شغالين لحد الساعة كام؟", "label": "other"}
+{"text": "استلمت منتج مستعمل على إنه جديد", "label": "complaint"}
+{"text": "ممكن تعرفوني بنفسكم؟ بتبيعوا إيه بالظبط؟", "label": "other"}
+{"text": "عايز أسترجع حسابي القديم", "label": "account_locked"}
+{"text": "رقم الموبايل اتغير والحساب مربوط بالقديم، أعمل إيه؟", "label": "account_locked"}
+{"text": "بعمل تسجيل دخول بفيسبوك وبيقولي الحساب مش موجود", "label": "account_locked"}
+{"text": "قررت مش هشتري المنتج، ألغوا الأوردر", "label": "cancel_order"}
+{"text": "عايزة أرجّع الفستان وآخد فلوسي لأن المقاس غلط", "label": "refund"}
+{"text": "إزاي ألغي الطلب من التطبيق؟", "label": "cancel_order"}
+{"text": "ممكن رقم التليفون بتاعكم؟", "label": "other"}
+{"text": "الطلب لسه حالته 'قيد التجهيز' من أسبوع", "label": "delivery_delay"}
+{"text": "هو الأوردر هيوصل قبل العيد ولا لأ؟ متأخر أوي", "label": "delivery_delay"}
+{"text": "ممكن تكنسلوا الأوردر وتعدلوه بطلب جديد؟", "label": "cancel_order"}
+{"text": "المنتج متوفر دلوقتي ولا لازم أستنى؟", "label": "product_question"}
+{"text": "عايز أعرف الطلب هيوصل إمتى بالظبط", "label": "delivery_delay"}
+{"text": "ده نصب، الإعلان قال حاجة والمنتج حاجة تانية", "label": "complaint"}
+{"text": "delivery taker 7 days w lessa ma geesh", "label": "delivery_delay"}
+{"text": "الشركة بتاعة الشحن بتقول الطلب عندكم وانتوا بتقولوا عندهم", "label": "delivery_delay"}
+{"text": "ممكن صور أكتر للمنتج من ورا؟", "label": "product_question"}
+{"text": "انتوا بتضحكوا على الناس، الجودة مش زي الإعلان", "label": "complaint"}
+{"text": "حسابي اتقفل ومش عارف أدخل", "label": "account_locked"}
+{"text": "التغليف كان وحش والمنتج جاي مفتوح", "label": "complaint"}
+{"text": "ممكن تفتحولي الحساب تاني؟", "label": "account_locked"}
+{"text": "ahsan teksaro el talab da, msh 3ayezo", "label": "cancel_order"}
+{"text": "ازاي اعمل unlock للاكونت بتاعي؟", "label": "account_locked"}
+{"text": "الفلوس اتحولت لرصيد المحفظة وأنا عايزها على الكارت", "label": "refund"}
+{"text": "ردودكم بطيئة وبتبقى نسخ ولصق مش بتحل حاجة", "label": "complaint"}
+{"text": "الأوردر واقف في المخزن ومبيتحركش", "label": "delivery_delay"}
+{"text": "ممكن عنوان الفرع الرئيسي؟", "label": "other"}
+{"text": "what's the battery life on this watch?", "label": "product_question"}
+{"text": "صباح الخير", "label": "other"}
+{"text": "you guys always mess up my orders", "label": "complaint"}
+{"text": "محتاج أعمل cancel للطلب قبل الدفع", "label": "cancel_order"}
+{"text": "الدفع بيوقف عند خطوة التحقق من البنك", "label": "payment_problem"}
+{"text": "المندوب قال هييجي النهارده ومجاش", "label": "delivery_delay"}
+{"text": "التطبيق مليان bugs ومحدش بيصلحها", "label": "complaint"}
+{"text": "ليه التوصيل بياخد كل ده؟", "label": "delivery_delay"}
+{"text": "ممكن أسترجع المبلغ؟ المنتج جالي بايظ", "label": "refund"}
+{"text": "فودافون كاش مش بيتقبل عندكم ليه؟", "label": "payment_problem"}
+{"text": "الكارت اتسحب منه فلوس بس الطلب لسه 'في انتظار الدفع'", "label": "payment_problem"}
+{"text": "الفلوس اتخصمت من الكارت والأوردر مظهرش", "label": "payment_problem"}
+{"text": "الجزمة دي بتطلع مقاس كبير ولا صغير؟", "label": "product_question"}
+{"text": "الـ OTP مبيجيليش وأنا بدفع", "label": "payment_problem"}
+{"text": "هو ينفع أرجّع الجزمة وآخد كاش باك؟", "label": "refund"}
+{"text": "هو في برنامج نقاط أو ولاء؟", "label": "other"}
+{"text": "كلمت خدمة العملاء ٣ مرات ومحدش حل المشكلة", "label": "complaint"}
+{"text": "ليه بتتحاسبوني رسوم زيادة عند الدفع؟", "label": "payment_problem"}
+{"text": "المنتج ده فيه خصم لو اشتريت اتنين؟", "label": "product_question"}
+{"text": "can't log in to my account, it says locked", "label": "account_locked"}
+{"text": "el login bey2olly eno el account mo3al2", "label": "account_locked"}
+{"text": "بقالي ساعات مستني المندوب ومحدش جه", "label": "delivery_delay"}
+{"text": "locked out of my account since yesterday", "label": "account_locked"}
+{"text": "محتاج أعرف ليه الشحنة اتأخرت عن الميعاد", "label": "delivery_delay"}
+{"text": "الحساب بتاعي اتسرق وحد غير الباسورد", "label": "account_locked"}
+{"text": "الشحنة اتأخرت وأنا محتاج المنتج ضروري", "label": "delivery_delay"}
+{"text": "ازاي أتابعكم على السوشيال ميديا؟", "label": "other"}
+{"text": "مش عارف أضيف كارت جديد في الحساب", "label": "payment_problem"}
+{"text": "عايز أتكلم مع حد من خدمة العملاء", "label": "other"}
+{"text": "تمام، شكراً", "label": "other"}
+{"text": "الكاميرا دي بتصور 4K ولا لأ؟", "label": "product_question"}
+{"text": "اتخصم مني المبلغ مرتين", "label": "payment_problem"}
+{"text": "momken a-cancel talab ana 3amlo men shewaya?", "label": "cancel_order"}
+{"text": "جالي طلب ناقص وكمان محدش رد عليا", "label": "complaint"}
+{"text": "ana 3ayez asta3'ed el mablag bta3 el talab", "label": "refund"}
+{"text": "انا مسافر ومش هكون موجود، الغوا الأوردر", "label": "cancel_order"}
+{"text": "عايز أشتغل معاكم، أبعت السيرة الذاتية فين؟", "label": "other"}
+{"text": "الفلوس لسه مرجعتش على الكارت", "label": "refund"}
+{"text": "كل مرة بطلب بيحصل نفس الغلط، زهقت", "label": "complaint"}
+{"text": "عايز أعمل return وأسترجع فلوسي", "label": "refund"}
+{"text": "3ayez a-cancel el order", "label": "cancel_order"}
+{"text": "البنك بيقول العملية اتنفذت وعندكم مش ظاهر إني دفعت", "label": "payment_problem"}
+{"text": "الفلوس نزلت من حسابي بس مجتش رسالة نجاح", "label": "payment_problem"}
+{"text": "كل ما أحاول أدخل بيطلب مني تحقق ومبيحصلش حاجة", "label": "account_locked"}
+{"text": "عايز ألغي الأوردر", "label": "cancel_order"}
+{"text": "أنا عايز أقدم شكوى رسمية ضد الفرع", "label": "complaint"}
+{"text": "الفرع مش نضيف والموظفين مش محترمين", "label": "complaint"}
+{"text": "التطبيق بيقولي 'تم تعليق الحساب' ليه؟", "label": "account_locked"}
+{"text": "بدفع وكل مرة يطلع error في الصفحة", "label": "payment_problem"}
+{"text": "اتأخرتوا في رد الفلوس أوي، ياريت تخلصوها", "label": "refund"}
+{"text": "الدفع بالتقسيط مش ظاهر ليا مع إن الخيار موجود", "label": "payment_problem"}
+{"text": "fein el order bta3i? lesa mawsalsh", "label": "delivery_delay"}
+{"text": "عندكم وظايف شاغرة؟", "label": "other"}
+{"text": "عايز أرجّع الموبايل وآخد فلوسي", "label": "refund"}
+{"text": "يا جماعة التوصيل بقاله كتير أوي، فين الطلب؟", "label": "delivery_delay"}
+{"text": "المندوب رمى الطلب قدام الباب ومشي", "label": "complaint"}
+{"text": "التحقق بخطوتين مش شغال ومش عارف أدخل", "label": "account_locked"}
+{"text": "عايز أرجّع الفلوس بتاعة الأوردر ده", "label": "refund"}
+{"text": "المنتج ناقص قطعة ومش عايزه، رجّعولي فلوسي", "label": "refund"}
+{"text": "المندوب اتصل وقال هييجي بكرة، ده تالت مرة يقول كده", "label": "delivery_delay"}
+{"text": "ينفع أعمل شراكة مع شركتكم؟", "label": "other"}
+{"text": "بلاش الطلب ده، شيلوه من عندكم", "label": "cancel_order"}
+{"text": "is this product available in black?", "label": "product_question"}
+{"text": "فاتورة الدفع جت بمبلغ غلط", "label": "payment_problem"}
+{"text": "لو سمحت وقفوا الطلب ده ومتبعتوهوش", "label": "cancel_order"}
+{"text": "3amalt el dafa3 w el talab lesa unpaid", "label": "payment_problem"}
+{"text": "اتبعتلي تنبيه دخول مشبوه وبعدها الحساب اتقفل", "label": "account_locked"}
+{"text": "هو في مشكلة في الشحن؟ الأوردرات كلها متأخرة", "label": "delivery_delay"}
+{"text": "كود الفاوتشر اتخصم بس المبلغ لسه زي ما هو", "label": "payment_problem"}
+{"text": "تسلمو، المشكلة اتحلت", "label": "other"}
+{"text": "el tv da ye3mel connect ma3a el playstation?", "label": "product_question"}
+{"text": "الأوردر المفروض يوصل ميعاد معين وعدى من غير ما يجي", "label": "delivery_delay"}
+{"text": "ضمان المنتج كام سنة؟", "label": "product_question"}
+{"text": "رجعتوا المنتج ومحدش رد الفلوس لحد دلوقتي", "label": "refund"}
+{"text": "الطلب لسه ماخرجش، ممكن تلغوه؟", "label": "cancel_order"}
+{"text": "إنستا باي مش بيشتغل في صفحة الدفع", "label": "payment_problem"}
+{"text": "رجّعولي فلوسي حالًا من فضلكم", "label": "refund"}
+{"text": "el account bta3i et2afal", "label": "account_locked"}
+{"text": "الطلب قالوا خرج للتوصيل من الصبح ولسه مجاش", "label": "delivery_delay"}
+{"text": "thanks for your help", "label": "other"}
+{"text": "لسه مستلمتش الأوردر ومعدّي الميعاد المحدد", "label": "delivery_delay"}
+{"text": "اتخصم مني مرتين وعايز واحدة منهم ترجع", "label": "refund"}
+{"text": "momken te2olly el wazn bta3 el gehaz da?", "label": "product_question"}
+{"text": "does the item come with a warranty card?", "label": "product_question"}
+{"text": "هو أقدر ألغي الأوردر لسه في مرحلة التجهيز؟", "label": "cancel_order"}
+{"text": "الحساب مقفول بعد ما حاولت أدخل من موبايل تاني", "label": "account_locked"}
+{"text": "المنتج جالي بايظ وده مش مقبول", "label": "complaint"}
+{"text": "عايز ألغي أوردر الإمبارح", "label": "cancel_order"}
+{"text": "كود الخصم مبيتطبقش وبيحسب عليا السعر كامل", "label": "payment_problem"}
+{"text": "طلبت بالغلط ومحتاج ألغيه بسرعة", "label": "cancel_order"}
+{"text": "السلام عليكم", "label": "other"}
+{"text": "الكارت بيترفض كل مرة مع إن فيه رصيد", "label": "payment_problem"}
+{"text": "هل الزيت ده طبيعي ١٠٠٪؟", "label": "product_question"}
+{"text": "هل المنتج ده مناسب للبشرة الحساسة؟", "label": "product_question"}
+{"text": "كود التحقق مبيوصلنيش على التليفون", "label": "account_locked"}
+{"text": "مش محتاج الطلب تاني، ممكن يتلغي؟", "label": "cancel_order"}
+{"text": "المنتج ده بيتغسل في الغسالة؟", "label": "product_question"}
+{"text": "هل الشنطة دي بتسع لابتوب ١٥ بوصة؟", "label": "product_question"}
+{"text": "فلوسي هترجع امتى؟ أنا رجعت المنتج من أسبوع", "label": "refund"}
+{"text": "المنتج رديء جداً مقارنة بالسعر", "label": "complaint"}
+{"text": "الجهاز ده بيجي بشاحن ولا لازم أشتريه لوحده؟", "label": "product_question"}
+{"text": "فين الـ refund اللي وعدتوني بيه؟", "label": "refund"}
+{"text": "عايز أرجّع الطلب واسترد المبلغ كامل", "label": "refund"}
+{"text": "el mobile da fih dual sim?", "label": "product_question"}
+{"text": "اتحظر حسابي من غير سبب", "label": "account_locked"}
+{"text": "ألغوا الأوردر ده، غلطت في العنوان وهطلب تاني", "label": "cancel_order"}
+{"text": "طلبي وصل المحافظة بس مش بيتسلم من ٥ أيام", "label": "delivery_delay"}
+{"text": "el card etsa7ab menno mablagh we el talab mesh mawgod", "label": "payment_problem"}
+{"text": "مش فاكر كنت عايز إيه", "label": "other"}
+{"text": "عايز ألغي الاشتراك والطلب الجاي", "label": "cancel_order"}
+{"text": "المقاس ده مناسب لواحد وزنه ٨٠ كيلو؟", "label": "product_question"}
+{"text": "هو الطلب اتبعت أصلاً ولا لأ؟ مفيش تحديث", "label": "delivery_delay"}
+{"text": "الغي طلب رقم ١٢٣٤٥ لو سمحت", "label": "cancel_order"}
+{"text": "هل الموقع ده رسمي؟", "label": "other"}
+{"text": "my account got suspended, please help", "label": "account_locked"}
+{"text": "هل التابلت ده بيدعم القلم؟", "label": "product_question"}
+{"text": "خدمة العملاء عندكم وحشة جداً", "label": "complaint"}
+{"text": "الدفع فشل بس الفلوس اتسحبت من حسابي", "label": "payment_problem"}
+{"text": "حسيت إني اتضحك عليا، المنتج مش أصلي", "label": "complaint"}
+{"text": "فيه توصيل للمنتج ده لأسوان؟", "label": "product_question"}
+{"text": "طلبت refund من ٣ أيام ولسه مفيش حاجة حصلت", "label": "refund"}
+{"text": "ana ta3ban gedan men el ta3amol da", "label": "complaint"}
+{"text": "شكراً جداً على مساعدتكم", "label": "other"}
+{"text": "طلبت منتجين بالغلط عايز ألغي واحد منهم", "label": "cancel_order"}
+{"text": "فيه من المنتج ده مقاس لارج؟", "label": "product_question"}
+{"text": "رقم التتبع مبيشتغلش والطلب لسه ماوصلش", "label": "delivery_delay"}
+{"text": "المحفظة الإلكترونية بتقول الرصيد مش كفاية وهو كفاية", "label": "payment_problem"}
+{"text": "please cancel order before shipping", "label": "cancel_order"}
+{"text": "خدمتكم اتدهورت أوي الفترة الأخيرة", "label": "complaint"}
+{"text": "أنا غضبان جداً من طريقة حل المشكلة", "label": "complaint"}
+{"text": "الطابعة دي بتدعم الواي فاي؟", "label": "product_question"}
+{"text": "لو رجّعت المنتج هاخد فلوسي كلها ولا هتخصموا حاجة؟", "label": "refund"}
+{"text": "الشحنة متأخرة أوي، هتوصل امتى؟", "label": "delivery_delay"}
+{"text": "استرجاع المبلغ بياخد قد إيه عندكم؟", "label": "refund"}
+{"text": "نسيت اليوزرنيم والباسورد الاتنين", "label": "account_locked"}
+{"text": "فيه عروض النهارده؟", "label": "other"}
+{"text": "فين طلبي؟ المفروض يوصل إمبارح", "label": "delivery_delay"}
+{"text": "الحساب بيقولي 'مؤقتاً غير متاح'", "label": "account_locked"}
+{"text": "الإيميل المسجل عندكم قديم ومش قادر أوصله", "label": "account_locked"}
+{"text": "اتحجب الحساب بعد آخر تحديث للتطبيق", "label": "account_locked"}
+{"text": "ممكن أعرف مواصفات اللابتوب ده بالتفصيل؟", "label": "product_question"}
+{"text": "the item was defective, can I get a refund?", "label": "refund"}
+{"text": "يا ريت حد يرد عليا", "label": "other"}
+{"text": "عايز أكنسل الشحنة قبل ما توصل", "label": "cancel_order"}
+{"text": "عايز اعرف مواعيد الإجازات الرسمية عندكم", "label": "other"}
+{"text": "أنا عايز refund لو سمحت", "label": "refund"}
+{"text": "هل الغسالة دي بتنشّف كمان؟", "label": "product_question"}
+{"text": "ده أسوأ تعامل شفته في حياتي", "label": "complaint"}
+{"text": "عايز أعرف الفرق بين الموديلين دول", "label": "product_question"}
+{"text": "سياسة الاسترجاع عندكم كام يوم؟ عايز أرجّع حاجة", "label": "refund"}
+{"text": "غيرت رأيي ومش عايز الطلب، الغوه", "label": "cancel_order"}
+{"text": "عايز ألغي جزء من الطلب بس مش كله", "label": "cancel_order"}
+{"text": "المندوب مجاش ولا رد على التليفون", "label": "delivery_delay"}
+{"text": "طلبي كان المفروض يوصل الخميس واحنا النهارده الأحد", "label": "delivery_delay"}
+{"text": "غيرت رقم تليفوني ومش عارف أدخل على الحساب", "label": "account_locked"}
+{"text": "أنا مش راضي عن الخدمة خالص", "label": "complaint"}
+{"text": "مش هتعامل معاكم تاني بعد اللي حصل", "label": "complaint"}
+{"text": "هل في تقسيط على الثلاجة دي؟", "label": "product_question"}
+{"text": "ملوش لازمة، خلاص", "label": "other"}
+{"text": "المندوب كان قليل الذوق معايا", "label": "complaint"}
+{"text": "المنتج اللي وصلني غير المطلوب خالص", "label": "complaint"}
+{"text": "الدفع عن طريق Apple Pay مش شغال عندكم", "label": "payment_problem"}
+{"text": "ازاي اكنسل طلب انا عملته من ساعة؟", "label": "cancel_order"}
+{"text": "مش قادر أسجل دخول، بيقولي الحساب موقوف", "label": "account_locked"}
+{"text": "good morning, quick question", "label": "other"}
+{"text": "عايز أسجل شركتي كمورد عندكم", "label": "other"}
+{"text": "الغي الطلب فورًا قبل ما يتحرك من المخزن", "label": "cancel_order"}
+{"text": "can't complete checkout, card keeps getting declined", "label": "payment_problem"}
+{"text": "انتوا خصمتوا مني فلوس الشحن غلط، عايزها ترجع", "label": "refund"}
+{"text": "اللي طلبته مش متوفر بقى ضروري، عايز اكنسله", "label": "cancel_order"}
+{"text": "ممكن تتأكدوا من هويتي وترجعولي حسابي؟ معايا الببطاقة", "label": "account_locked"}
+{"text": "هل عندكم loyalty program؟", "label": "other"}
+{"text": "ragga3t el montag w mesh la2y el refund", "label": "refund"}
+{"text": "ممكن حد يكلمني علشان نفتح الحساب؟ مش عارف اعمل ايه", "label": "account_locked"}
+{"text": "الاوردر لسه بيقولي في انتظار الدفع مع اني دفعت امبارح", "label": "payment_problem"}
+{"text": "موقعكم بيهنج وبيضيع الأوردرات، حاجة مش مقبولة", "label": "complaint"}
+{"text": "المندوب لسه معداش عليا، ينفع الغي دلوقتي؟", "label": "cancel_order"}
+{"text": "كل مرة التوصيل بيتأخر عن الميعاد اللي بتقولوه", "label": "delivery_delay"}
+{"text": "ana mesh laa2y ay ta7dees 3ala el shehna", "label": "delivery_delay"}
+{"text": "el mandoob ba2ullo bokra w mesh by3ml 7aga", "label": "delivery_delay"}
+{"text": "اتأخرتوا عليا، كنت محتاج المنتج قبل السفر", "label": "delivery_delay"}
+{"text": "في كارت هدايا ممكن اشتريه؟", "label": "other"}
+{"text": "ghayart ra2yi w msh 3ayez el montag", "label": "cancel_order"}
+{"text": "فين سياسة الخصوصية بتاعتكم؟", "label": "other"}
+{"text": "this is the worst service I've ever experienced", "label": "complaint"}
+{"text": "how do I cancel an order after payment?", "label": "cancel_order"}
+{"text": "7sabi at3al ba3d ma 3amalt login ghalat kam mara", "label": "account_locked"}
+{"text": "رفضتوا ترجعوا لي فلوسي بحجة ان المنتج مفتوح، وده مش صح", "label": "refund"}
+{"text": "رقم الكارت بيتكتب صح بس بيقولي بيانات غير صحيحة", "label": "payment_problem"}
+{"text": "ينفع الغي الطلب بعد ما الشحنة خرجت؟", "label": "cancel_order"}
+{"text": "الطلب كان المفروض يوصل امبارح وماجاش", "label": "delivery_delay"}
+{"text": "نسيت الباسورد وكمان الايميل القديم مبقاش شغال", "label": "account_locked"}
+{"text": "is this laptop good for gaming?", "label": "product_question"}
+{"text": "kod el khasm mesh sha3'al 3and el payment", "label": "payment_problem"}
+{"text": "el fostan da maqas kebeer wala so3'ayar?", "label": "product_question"}
+{"text": "بقالي اسبوعين مستني الفلوس بعد الارتجاع ولسه مجتش", "label": "refund"}
+{"text": "el mandoob kan bayo3 fi el kalam w rama el talab", "label": "complaint"}
+{"text": "تمام الحمد لله، سلام عليكم", "label": "other"}
+{"text": "هل التيشيرت ده قطن 100%؟", "label": "product_question"}
+{"text": "التطبيق بيطلب مني تحقق بخطوتين ومعييش الموبايل القديم", "label": "account_locked"}
+{"text": "بعت ايصال التحويل من ساعتين ومحدش اكد", "label": "payment_problem"}
+{"text": "ممكن ارجع الساعة وآخد فلوسها؟ لسه في الكرتونة", "label": "refund"}
+{"text": "your delivery guy was rude and threw the package", "label": "complaint"}
+{"text": "الاكونت بتاعي اتبلوك فجأة ومعملتش حاجة", "label": "account_locked"}
+{"text": "azay a3mel account gedeed?", "label": "other"}
+{"text": "ازاي اعرف المندوب رقمه علشان اكلمه؟", "label": "delivery_delay"}
+{"text": "what's the difference between the pro and the regular model?", "label": "product_question"}
+{"text": "3andokom far3 fel eskendereya?", "label": "other"}
+{"text": "el talab geh m2'tolt w el mandoob ma7taramnish w lama kallemt el service 2alo lazem astanna 48 sa3a, da mesh ta3amol ma3a 3amil beydfa3 floos", "label": "complaint"}
+{"text": "طلبت من أسبوعين والاوردر لسه في المخزن", "label": "delivery_delay"}
+{"text": "اتأخرتوا ورجعتوا بغلطة تانية، شغل عشوائي", "label": "complaint"}
+{"text": "الشحنة راحت لفرع تاني بالغلط وده سبب التأخير", "label": "delivery_delay"}
+{"text": "اتل بيا مندوب المبيعات وضحك عليا في المواصفات", "label": "complaint"}
+{"text": "متى هيتسلم طلبي؟ التاريخ المتوقع عدى", "label": "delivery_delay"}
+{"text": "كل مرة ادخل بيقولي \"بيانات غير صحيحة\" وانا متأكد انها صح", "label": "account_locked"}
+{"text": "tamam msh me7tag 7aga tanya", "label": "other"}
+{"text": "ياريت حد يفكلي الحساب ضروري عندي طلب لازم يتأكد", "label": "account_locked"}
+{"text": "ana kaman marra b7awel ad5ol w byqolly el account mat3ool, w ana 3andy order lazem yewsal el yom, yarayet 7ad yesa3dny asra3 ma yomken", "label": "account_locked"}
+{"text": "المنتج ده اصلي ولا هاي كوبي؟", "label": "product_question"}
+{"text": "مفيش اي تحديث على الشحنة من يومين", "label": "delivery_delay"}
+{"text": "الـ packaging كان سيء جدا والمنتج اتكسر", "label": "complaint"}
+{"text": "3andokom el 7aga di bel lon el abyad?", "label": "product_question"}
+{"text": "el flos lessa ma rege3tsh we da 5alas 10 ayam", "label": "refund"}
+{"text": "msh la2y zorar elgha2 el talab fel app", "label": "cancel_order"}
+{"text": "الأوردر متأخر وmy tracking number مش شغال", "label": "delivery_delay"}
+{"text": "el montag geh 5aban w 3ayez floosy", "label": "refund"}
+{"text": "حاجة تقرف، المنتج ريحته وحشة وباين انه قديم", "label": "complaint"}
+{"text": "الصفحة بتهنج لما بدوس على تأكيد الدفع", "label": "payment_problem"}
+{"text": "talabt el size el ghalat, algho 3ashan a3mel gdeed", "label": "cancel_order"}
+{"text": "هل في برنامج نقاط او ولاء للعملاء؟", "label": "other"}
+{"text": "hi, anyone there?", "label": "other"}
+{"text": "المنتج الأصلي غير المقلد، وانتوا بعتولي تقليد", "label": "complaint"}
+{"text": "حد دخل على حسابي وغير الباسورد، ساعدوني", "label": "account_locked"}
+{"text": "لسه الطلب ماخرجش من المخزن، ينفع الغيه؟", "label": "cancel_order"}
+{"text": "الحساب اتسرق وفيه بياناتي والكارت، الحقوني", "label": "account_locked"}
+{"text": "el visa betet3'afel 3and el dafa3", "label": "payment_problem"}
+{"text": "الموقع بيكدب في تاريخ الانتاج، المنتج منتهي تقريبا", "label": "complaint"}
+{"text": "الشاشة جت فيها خدوش وده تقصير في التغليف", "label": "complaint"}
+{"text": "مش محتاج الطلب خلاص، حد يلغيه ضروري", "label": "cancel_order"}
+{"text": "el mandoob lessa ma3adash, a2dar a2'li dilwa2ty?", "label": "cancel_order"}
+{"text": "الغسالة دي كام كيلو وبتستهلك كهرباء كتير؟", "label": "product_question"}
+{"text": "عايز refund للأوردر ده لأنه وصل متكسر", "label": "refund"}
+{"text": "عايز ادفع كاش عند الاستلام بس الخيار مش ظاهر", "label": "payment_problem"}
+{"text": "المنتج صالح للاستخدام لحد امتى؟", "label": "product_question"}
+{"text": "el talab lessa mesh kharag, mmken talghoh?", "label": "cancel_order"}
+{"text": "فاتورتي طلعت أعلى من اللي ظاهر في اللة", "label": "payment_problem"}
+{"text": "ayoh ana 3ayez a-cancel qabl ma yeshna7", "label": "cancel_order"}
+{"text": "ازاي اغير الايميل المربوط بحسابي لو مش قادر ادخل؟", "label": "account_locked"}
+{"text": "مواعيد التسليم اللي على الموقع مش حقيقية خالص", "label": "delivery_delay"}
+{"text": "ظهرلي ان العملية فشلت بس الفلوس نزلت من حسابي", "label": "payment_problem"}
+{"text": "kol mara a3mel ordeer yeegi 3'alat", "label": "complaint"}
+{"text": "لو سمحتم عايز الغي الاوردر رقم 4521 فورا", "label": "cancel_order"}
+{"text": "رجعتولي الفلوس بس على كارت قديم اتلغى، اعمل ايه؟", "label": "refund"}
+{"text": "el montag da asli wala copy?", "label": "product_question"}
+{"text": "el app by2olly account blocked leih keda?", "label": "account_locked"}
+{"text": "غيرت رأيي ومش عايز المنتج، الغوا الطلب", "label": "cancel_order"}
+{"text": "الحالة \"خرج للتوصيل\" بقاله ٣ ايام", "label": "delivery_delay"}
+{"text": "هو الاسترجاع بياخد قد ايه على فيزا؟", "label": "refund"}
+{"text": "ana bas 3ayez a3raf el mawa3eed", "label": "other"}
+{"text": "terrible quality, not as advertised at all", "label": "complaint"}
+{"text": "جالي منتج غلط ومش عايزه، عايز فلوسي بس", "label": "refund"}
+{"text": "el tracking waa2ef men yomeen", "label": "delivery_delay"}
+{"text": "أنا مسافر ومش هكون موجود، الغوا الطلب لو سمحتم", "label": "cancel_order"}
+{"text": "hal momken ashtaree gift card?", "label": "other"}
+{"text": "عايز استرداد كامل، المنتج مش شغال خالص", "label": "refund"}
+{"text": "momken tefta7o el account tany? ana m3mltsh 7aga", "label": "account_locked"}
+{"text": "مفيش احترام لوقت العميل عندكم خالص", "label": "complaint"}
+{"text": "كام يوم عندي علشان اطلب استرجاع بعد الاستلام؟", "label": "refund"}
+{"text": "sa3ed 3alaikom ya gama3a", "label": "other"}
+{"text": "المنتج اتكسر في الشحن وعايزة تعويض او استرداد", "label": "refund"}
+{"text": "when will my order arrive? it's urgent", "label": "delivery_delay"}
+{"text": "el code mesh bywsalny 3ala el mobile", "label": "account_locked"}
+{"text": "مين صاحب الشركة؟", "label": "other"}
+{"text": "the courier never showed up today", "label": "delivery_delay"}
+{"text": "can I return this and get a full refund?", "label": "refund"}
+{"text": "el mablag etkhasam bas el order mesh mawgood", "label": "payment_problem"}
+{"text": "رقم التتبع مبيشتغلش ومش عارف الاوردر فين", "label": "delivery_delay"}
+{"text": "3ayez a2adem shakwa rasmeya", "label": "complaint"}
+{"text": "daf3et bel fawry w el order lessa mesh mo2akad", "label": "payment_problem"}
+{"text": "الطلب ده كان هدية والمناسبة اتلغت، الغوه", "label": "cancel_order"}
+{"text": "el montag gali ma2too3 w mesh zay el sora", "label": "complaint"}
+{"text": "delivery has been delayed for over a week", "label": "delivery_delay"}
+{"text": "momken ad fa3 bel taqseet mn gher credit card?", "label": "payment_problem"}
+{"text": "el sama3a de bluetooth wla bel selk?", "label": "product_question"}
+{"text": "عايز اتواصل مع قسم التسويق", "label": "other"}
+{"text": "في عندكم فروع في الاسكندرية؟", "label": "other"}
+{"text": "el akount etqafal w feeh foos fel mahfaza", "label": "account_locked"}
+{"text": "ينفع استرجع بعد 20 يوم من الاستلام؟", "label": "refund"}
+{"text": "هل الكنبة دي بتتفك وتتركب لو هنقل الشقة؟", "label": "product_question"}
+{"text": "هو الزيت ده مناسب للشعر الجاف؟", "label": "product_question"}
+{"text": "البطارية بتعيش قد ايه في الاستخدام العادي؟", "label": "product_question"}
+{"text": "el card bytrefed w feeh rased kfaya", "label": "payment_problem"}
+{"text": "My account got locked and I didn't do anything wrong", "label": "account_locked"}
+{"text": "الموقع ده تابع لشركة ايه؟", "label": "other"}
+{"text": "the verification code keeps failing, عايز أدخل بسرعة", "label": "account_locked"}
+{"text": "من امبارح بحاول ادخل على حسابي وكل مرة بيقولي الحساب مقفول، وانا غيرت الباسورد من اسبوع بس وبعتلكم ايميل ومحدش رد عليا لحد دلوقتي", "label": "account_locked"}
+{"text": "el 3oood bt5alas emta?", "label": "other"}
+{"text": "cancel order number 7788 asap", "label": "cancel_order"}
+{"text": "mfeesh 7ad byrod 3ala el shakawy", "label": "complaint"}
+{"text": "خدمة العملاء عندكم زفت، بتكلموني وبتقفللوا في وشي", "label": "complaint"}
+{"text": "my order is late, it was supposed to arrive yesterday", "label": "delivery_delay"}
+{"text": "do you have a mobile app for iPhone?", "label": "other"}
+{"text": "عندكم عروض الجمعة البيضاء امتى؟", "label": "other"}
+{"text": "refund hasn't arrived yet and it's been 2 weeks", "label": "refund"}
+{"text": "el talab met2a5er awy mesh wasel lehad dilwa2ty", "label": "delivery_delay"}
+{"text": "el mobile da bydaam 2 sim?", "label": "product_question"}
+{"text": "مش راضي يفتح معايا الحساب حتى بعد ما عملت اعادة تعيين للباسورد", "label": "account_locked"}
+{"text": "المنتج ده بيجي بشاحن في العلبة؟", "label": "product_question"}
+{"text": "جربت ٣ كروت مختلفة وكلهم بيترفضوا", "label": "payment_problem"}
+{"text": "الجهاز جالي مش بيشتغل وعايز ارجعه النهارده", "label": "refund"}
+{"text": "مقاسات الجاكيت ده ايه؟ انا لابس لارج عادة", "label": "product_question"}
+{"text": "المندوب كان قليل الأدب جدا معايا", "label": "complaint"}
+{"text": "مش عارف أضيف كارت جديد، بيقفل التطبيق", "label": "payment_problem"}
+{"text": "مش عارف ادخل علي حسابي بيقولي الحساب موقوف", "label": "account_locked"}
+{"text": "3andokom wazayef sha3ya fel far3 el re2esy?", "label": "other"}
+{"text": "الفلوس نزلت ناقصة 50 جنيه مصاريف الشحن، دي حقي ارجعها", "label": "refund"}
+{"text": "حاولت ادفع بالفيزا اكتر من 4 مرات والصفحة بتقولي حصل خطأ، وبعد كده لقيت رسالة من البنك ان 3 عمليات اتسحبوا مني فعلا، ايه اللي بيحصل ده", "label": "payment_problem"}
+{"text": "بيطلب مني كود من البنك ومبيجيش على الموبايل", "label": "payment_problem"}
+{"text": "kafaya keda, ana msh haset3'del taani men 3andokom", "label": "complaint"}
+{"text": "كود التحقق مبيوصلنيش علي الموبايل فمش قادر أسسجل دخول", "label": "account_locked"}
+{"text": "رسالة \"الحساب معطل مؤقتا\" بتظهرلي كل ما أحاول ادخل", "label": "account_locked"}
+{"text": "talabt hedya le 3eed melad ma3 el mafrood tewsal abl el kamees w lessa el tracking by2ol in transit men 4 ayam, momken 7ad yeshof el mawdoo3 dah", "label": "delivery_delay"}
+{"text": "السماعة دي بلوتوث ولا بسلك؟", "label": "product_question"}
+{"text": "دفعت بفودافون كاش والفلوس راحت والطلب مظهرش", "label": "payment_problem"}
+{"text": "الأوردر لسه مجاش وعيد ميلاد ابني بكرة", "label": "delivery_delay"}
+{"text": "المنتج ده هيرجع تاني ولا خلص نهائيا؟", "label": "product_question"}
+{"text": "الاوردر بتاعي كان المفروض يوصل يوم الاتنين وانهارده الجمعة ولسه التتبع بيقول جاري التجهيز، وكل ما اكلم المندوب يقولي بكرة ان شاء الله", "label": "delivery_delay"}
+{"text": "does it come with a charger?", "label": "product_question"}
+{"text": "ممكن تلغوا كل طلباتي المعلقة مرة واحدة؟", "label": "cancel_order"}
+{"text": "الغطا ده مقاوم للميه؟", "label": "product_question"}
+{"text": "3ayez ekallem el mandoob, mesh 3ando raqam", "label": "delivery_delay"}
+{"text": "رجعت الشنطة والمفروض فلوسي ترجع في 7 ايام، فين الفلوس؟", "label": "refund"}
+{"text": "الاوردر اتأجل مرتين من غير ما حد يبلغني", "label": "delivery_delay"}
+{"text": "el bank ba3at kod w mawsalsh", "label": "payment_problem"}
+{"text": "el krema di momken tetesta5dem lel bashra el dohneya?", "label": "product_question"}
+{"text": "الشنطة دي بتشيل لابتوب ١٥ بوص؟", "label": "product_question"}
+{"text": "el order lessa \"processing\" w 3ayez algh", "label": "cancel_order"}
+{"text": "حد يرد عليا بقى، بعتلكم ٥ ايميلات ومفيش رد", "label": "complaint"}
+{"text": "اتحاسبت مرتين على نفس الطلب وعايز واحدة منهم ترجع", "label": "refund"}
+{"text": "hi, I'm a student and I wanted to ask if you offer any student discounts or if there is a newsletter where I can follow upcoming sales and promotions", "label": "other"}
+{"text": "مش عايز استبدال، عايز فلوسي بس لو سمحتم", "label": "refund"}
+{"text": "اتسحب مني المبلغ بس الاوردر مش موجود في حسابي", "label": "payment_problem"}
+{"text": "I returned the item, where's my money?", "label": "refund"}
+{"text": "الكارت بيترفض كل مرة مع ان فيه رصيد", "label": "payment_problem"}
+{"text": "الطلب اتلغى والمبلغ لسه متخصم من الكارت", "label": "refund"}
+{"text": "what size should I order if I'm 180cm and 80kg?", "label": "product_question"}
+{"text": "emta haywsal talabi? el ma3ad 5alas 3adda", "label": "delivery_delay"}
+{"text": "wrong item delivered, refund me please", "label": "refund"}
+{"text": "المحفظة بتاعتي مفيهاش الرصيد اللي دفعته، اتحسب فين؟", "label": "payment_problem"}
+{"text": "el wallet etkhasam menha 3'alat", "label": "payment_problem"}
+{"text": "دوست على تأكيد بالغلط، لغيه بسرعة", "label": "cancel_order"}
+{"text": "الضمان اللي كتبتوه ده كلام فاضي، رفضوا يصلحوا الجهاز", "label": "complaint"}
+{"text": "الطابعة دي بتطبع من الموبايل؟", "label": "product_question"}
+{"text": "msh 3arf a3mel reset lel password, el link mesh byegy", "label": "account_locked"}
+{"text": "تمام شرا مفيش حاجة تانية", "label": "other"}
+{"text": "اتخصمت مني الفلوس مرتين من الفيزا", "label": "payment_problem"}
+{"text": "ana nsit el password w el mail el adeem mesh sha8al", "label": "account_locked"}
+{"text": "I can't login, it says account suspended", "label": "account_locked"}
+{"text": "عملت طلب استرجاع بس حالته لسه \"قيد المراجعة\" من فترة", "label": "refund"}
+{"text": "account bta3i etafal w msh 3aref ad5ol", "label": "account_locked"}
+{"text": "etkhasam menny el mablag marteen", "label": "payment_problem"}
+{"text": "I returned my order two weeks ago and your system says 'refund processed' but I still haven't received anything in my bank account, can someone check please?", "label": "refund"}
+{"text": "كنت طالب موبايل وبعدين لقيت ان العنوان اللي كتبته قديم، ممكن تلغوا الاوردر قبل ما يتشحن وانا اعمل طلب جديد بالعنوان الصح وبنفس الكود خصم؟", "label": "cancel_order"}
+{"text": "قالولي التوصيل خلال 3 ايام وبقالي أسبوعين", "label": "delivery_delay"}
+{"text": "مساء الخير، عايز اسأل على حاجة بسيطة", "label": "other"}
+{"text": "el montag da lessa mawgood fel makhzan?", "label": "product_question"}
+{"text": "كنسلت من الموقع بس الحالة مغرتش", "label": "cancel_order"}
+{"text": "fee barnameg points lel 3omala2?", "label": "other"}
+{"text": "هل في لون تاني غير الأسود؟", "label": "product_question"}
+{"text": "ليه بيتحسب عليا رسوم اضافية عند الدفع بالكارت؟", "label": "payment_problem"}
+{"text": "بيقوولي خطأ في بوابة الدفع وانا بحاول ادفع", "label": "payment_problem"}
+{"text": "el order lessa fel makhzan men sa3et ma talabto", "label": "delivery_delay"}
+{"text": "هل ممكن اعمل تعاون إعلاني معاكم؟", "label": "other"}
+{"text": "الفستان مش مقاسي ومنفعش يتبدل، مكن ارجعه واخد المبلغ؟", "label": "refund"}
+{"text": "بقالي عشر ايام مستني والتتبع واقف على نفس الحالة", "label": "delivery_delay"}
+{"text": "بحاول أسجل دخول من اللابتوب وبيطلعلي كابتشا مبتخلصش", "label": "account_locked"}
+{"text": "غيرت رقم تليفوني ومش عارف أستلم الـ OTP", "label": "account_locked"}
+{"text": "is the refund going back to my card or the wallet?", "label": "refund"}
+{"text": "el gehaz da bydaam wi-fi 6?", "label": "product_question"}
+{"text": "حسابي اتفتح من جهاز غريب وبعدها اتقفل", "label": "account_locked"}
+{"text": "ازاي أغير طريقة الدفع بعد ما كملت اطلب؟", "label": "payment_problem"}
+{"text": "هل ممكن الدفع بالتقسيط مع بنك مصر؟", "label": "payment_problem"}
+{"text": "el 3elba geyaa maftoo7a w nakes 7agat", "label": "complaint"}
+{"text": "رجعت الطلب من ١٠ ايام ومفيش اي اشعار بالاسترداد", "label": "refund"}
+{"text": "اللدفع بإنستا باي مبيشتغلش معايا خالص", "label": "payment_problem"}
+{"text": "shokran awy, ma3a el salama", "label": "other"}
+{"text": "الشاشة دي حجمها كام بوص؟", "label": "product_question"}
+{"text": "هكتب تقييم وحش على كل المنصات لو محدش حل مشكلتي", "label": "complaint"}
+{"text": "الخصم من البنك حصل بس الموقع بيقول الدفع لسه معلق", "label": "payment_problem"}
+{"text": "بيطلعلي رسالة إن الحساب متقفل لدواعي أمنية، ده معنناه إيه؟", "label": "account_locked"}
+{"text": "اتعاملت معاملة وحشة من الموظفة في الشات", "label": "complaint"}
+{"text": "الحاجة دي بتتركب لوحدي ولا محتاج فني؟", "label": "product_question"}
+{"text": "هل ممكن اتعاقد معاكم كتاجر؟", "label": "other"}
+{"text": "هل هيتخصم مني رسوم لو لغيت الطلب بعد الشحن؟", "label": "cancel_order"}
+{"text": "ممكن ارسل لكم سيرتي الذاتية؟", "label": "other"}
+{"text": "7aseb 3alaya 2 marra w 3ayez a55od wa7da", "label": "refund"}
+{"text": "انا بتكلم مع انسان ولا روبوت؟", "label": "other"}
+{"text": "فين زرار الغاء الطلب في التطبيق؟ مش لاقيه", "label": "cancel_order"}
+{"text": "ana 3ayza refund 3ala el kart msh 3ala el wallet", "label": "refund"}
+{"text": "is the faric breathable?", "label": "product_question"}
+{"text": "الفلوس رجعت على محفظة الموقع وانا طلبت على الكارت البنكي", "label": "refund"}
+{"text": "حسابي بتاع زمان ومش فاكر الايميل الي سجلت بيه", "label": "account_locked"}
+{"text": "el shehna kanet mafrood tewsal el talat w lessa", "label": "delivery_delay"}
+{"text": "اتفقنا اني هرجع الطلب والمندوب جه وخده، فين الاستداد؟", "label": "refund"}
+{"text": "3ayez a3mel cancel lel order bta3i", "label": "cancel_order"}
+{"text": "شكرا ليكم، الله يعطيكم العافية", "label": "other"}
+{"text": "الصنف اللي وصلني مختلف تماما عن اللي طلبته", "label": "complaint"}
+{"text": "3ayez asterged el floos bta3et el order", "label": "refund"}
+{"text": "المندوب اتصل وقالي هو في الطريق ومجاش من ٤ ساعات", "label": "delivery_delay"}
+{"text": "بفكر اشتري الغسالة الاوتوماتيك دي بس عايز اعرف هي بتنفع لعيلة 5 افراد ولا صغيرة عليا، وهل التوصيل والتركيب مجاني ولا ليهم مصاريف؟", "label": "product_question"}
+{"text": "عايزة اعرف ليه حسابي اتحظر؟ انا مخالفتش حاجة", "label": "account_locked"}
+{"text": "اشتريت سماعة بـ 1200 جنيه وجت بتقطع في الصوت، رجعتها للمندوب من اسبوعين وقالولي الفلوس هترجع في 5 ايام وبرضو لسه مفيش حاجة وصلتني", "label": "refund"}
+{"text": "ده مش أول مرةة، دايما فيه نقص في الاوردر", "label": "complaint"}
+{"text": "لينك استعادة الباسورد مبيوصلش على الايميل نهائي", "label": "account_locked"}
+{"text": "المندوب بيقولي هيجي بكرة بقاله تلات ايام", "label": "delivery_delay"}
+{"text": "المندوب جاب المنتج متأخر جدا فمبقتش محتاجه، عايز الفلوس", "label": "refund"}
+{"text": "mumken a3raf el size el monaseb le 3'arad 80cm?", "label": "product_question"}
+{"text": "teta5aro tany, kol mara nafs el 7eka", "label": "delivery_delay"}
+{"text": "ازاي اغير اللغة في التطبيق؟", "label": "other"}
+{"text": "good morning team", "label": "other"}
+{"text": "I ordered by mistake, can you cancel it?", "label": "cancel_order"}
+{"text": "ana mestany el order men esbo3een", "label": "delivery_delay"}
+{"text": "can I pay cash on delivery?", "label": "payment_problem"}
+{"text": "في ضمان على اللابتوب ده؟ ومدته قد ايه؟", "label": "product_question"}
+{"text": "فضلت مستني في البيت طول اليوم ومحدش جه", "label": "delivery_delay"}
+{"text": "عايز الغي الاوردر واسترجع الفلوس على نفس الكارت", "label": "cancel_order"}
+{"text": "el mandoob 5ad el talab bs el mablag lessa msh 3andy", "label": "refund"}
+{"text": "في الموبايل ده خاصية البصمة؟", "label": "product_question"}
+{"text": "عايز فاتورة ضريبية للمبلغ اللي دفعته", "label": "payment_problem"}
+{"text": "عايز cancel لأي order لسه ماتشحنش", "label": "cancel_order"}
+{"text": "mesh 3ayez estebdal, 3ayez el mablag bas", "label": "refund"}
+{"text": "الطلب واصل مدينتي بس مخرجش للتوصيل", "label": "delivery_delay"}
+{"text": "طلبت المقاس غلط، ممكن تلغوه علشان اطلب صح؟", "label": "cancel_order"}
+{"text": "el service 3andokom wes5 gedan", "label": "complaint"}
+{"text": "انا زهقت من الوعود الكدابة بتاعتكم", "label": "complaint"}
+{"text": "ana ta3ban men el ta3amol da, 7ad yetkalem m3aya", "label": "complaint"}
+{"text": "the cancel button is greyed out, why?", "label": "cancel_order"}
+{"text": "I've emailed 5 times and nobody replied, unacceptable", "label": "complaint"}
+{"text": "الغاء الطلب بيقولي \"غير متاح\" ليه؟", "label": "cancel_order"}
+{"text": "ممكن اعرف بلد المنشأ للمنتج ده؟", "label": "product_question"}
+{"text": "هو التوصيل للمحافظات بياخد كام يوم بالظبط؟", "label": "delivery_delay"}
+{"text": "كنت عامل الطلب مرتين ومحتاج الغي واحد منهم", "label": "cancel_order"}
+{"text": "what are your working hours on holidays?", "label": "other"}
+{"text": "المنتج وصل ناقص قطعتين وعايز حد مسؤول يكلمني", "label": "complaint"}
+{"text": "شحنتي علقت في الجمارك ولا ايه؟", "label": "delivery_delay"}
+{"text": "الدفع بـ Apple Pay مش بيظهر عندي ليه؟", "label": "payment_problem"}
+{"text": "how long does it take to unlock an account?", "label": "account_locked"}
+{"text": "3amalt ordder 2 marat bel ghalat, el3o wa7ed", "label": "cancel_order"}
+{"text": "المندوب حاول يوصلني مرة وحدة بس وبعدها اختفى", "label": "delivery_delay"}
+{"text": "اشتريت منكم تلات مرات وكل مرة في مشكلة، كفاية كده", "label": "complaint"}
+{"text": "دخلت الباسورد غلط تلات مرات والحساب اتقفل، أعمل ايه", "label": "account_locked"}
+{"text": "3ayez ersga3 7esabi el adeem please", "label": "account_locked"}
+{"text": "3amalt el payment men el app w el mablag etkhasam men el bank bs el order mesh zaher fel orders bta3ty w mesh weslni ay confirmation email", "label": "payment_problem"}
+{"text": "هو ينفع اقسط على التقسيط من غير كارت ائتمان؟", "label": "payment_problem"}
+{"text": "الحساب بتاعي مقفول بقاله يومين ومحدش بيرد عليا", "label": "account_locked"}
+{"text": "بقولكم الغوا الاوردر قبل ما يتشحن!", "label": "cancel_order"}
+{"text": "كل مرة بتوعدوني وبعدين مفيش حاجة بتتنفذ", "label": "complaint"}
+{"text": "where is my package? tracking shows no update", "label": "delivery_delay"}
+{"text": "ازيكم يا جماعة", "label": "other"}
+{"text": "kam yom el refund by5od 3ala el visa?", "label": "refund"}
+{"text": "ازاي اعمل حساب جديد على الموقع؟", "label": "other"}
+{"text": "هل الـ warranty على الجهاز ده سنة ولا سنتين؟", "label": "product_question"}
+{"text": "the promo code isn't applying at checkout", "label": "payment_problem"}
+{"text": "عايز رقم المرجع بتاع الاسترداد علشان اتابع مع البنك", "label": "refund"}
+{"text": "عايز اعرف ليه الشحنة اتأخرت وهتوصل امتى", "label": "delivery_delay"}
+{"text": "ازاي أسترد فلوس الأووردر اللي اتلغى بعد ما دفعت؟", "label": "refund"}
+{"text": "ايه مواعيد العمل في الاجازات الرسمية؟", "label": "other"}
+{"text": "money deducted but no order confirmation", "label": "payment_problem"}
+{"text": "payment keeps failing even though my card is fine", "label": "payment_problem"}
+{"text": "اسمع لو سمحت، عايز اعرف طريقة التواصل على واتساب", "label": "other"}
+{"text": "fe daman 3ala el tv da? kam sana?", "label": "product_question"}
+{"text": "لقيت المنتج أرخص في مكان تاني، الغوا الاوردر", "label": "cancel_order"}
+{"text": "you sent me a fake product, I want to talk to a manager", "label": "complaint"}
+{"text": "hello I need to cancel order #5532 because I'm traveling tomorrow and no one will be home to receive it, please confirm the cancellation by sms or email", "label": "cancel_order"}
+{"text": "someone hacked my account, need to lock it and recover it asap", "label": "account_locked"}
+{"text": "اتأخر كتير فقررت الغي الطلب", "label": "cancel_order"}
+{"text": "I was charged twice for the same order", "label": "payment_problem"}
+{"text": "عايز اشترك في النشرة البريدية بتاعتكم", "label": "other"}
+{"text": "هل ممكن تسرعوا الشحن؟ مستعجل جدا", "label": "delivery_delay"}
+{"text": "السلام عليكم، انا صاحب مشروع صغير وعايز اعرف لو في امكانية اني اعرض منتجاتي على موقعكم، وايه الشروط والمستندات المطلوبة للتسجيل كتاجر؟", "label": "other"}
+{"text": "بشتكي من المندوب، رمى الطرد قدام الباب ومشي", "label": "complaint"}
+{"text": "ممكن اعرف مكونات الكريم ده؟ عندي حساسية", "label": "product_question"}
+{"text": "ايه الفرق بين الموديلين دول؟", "label": "product_question"}
+{"text": "عايز اتكلم مع المدير، دي خدمة سيئة جدا", "label": "complaint"}
+{"text": "الاسعار على الموقع غير الاسعار وقت الدفع، دي سرقة", "label": "complaint"}
+{"text": "please cancel my order before it ships", "label": "cancel_order"}
+{"text": "الغيت الاوردر من يومين وهو لسه ظاهر عندي \"قيد التنفيذ\"", "label": "cancel_order"}
+{"text": "momken ageb el mobile da w a5od floosy?", "label": "refund"}
+{"text": "ay 7ad da5al 3ala 7esai w ghayar el pass", "label": "account_locked"}
+{"text": "اتأكدت ان العنوان غلط، كنسل الطلب وانا اطلب تاني", "label": "cancel_order"}
+{"text": "كام ذاكرة التخزين في الجهاز ده؟", "label": "product_question"}
+{"text": "انا بقالي سنة بشتري منكم وعمري ما اتعاملت مع خدمة بالسوء ده، الطلب جه ناقص والمندوب اتخانق معايا ولما اتصلت بخدمة العملاء قفلوا السكة", "label": "complaint"}
+{"text": "الاكونت اتقفل ومعايا فلوس في المحفظة جواه", "label": "account_locked"}
+{"text": "el ase3ar fel mawqe3 mo5talefa 3an ely at7asabt beh", "label": "complaint"}
+{"text": "ممكن الغي جزء من الطلب وابقي الباقي؟", "label": "cancel_order"}
+{"text": "el3o el talab ba2a, ta7tet el3anween 3'alat", "label": "cancel_order"}
+{"text": "كود الخصم مش شغال وقت الدفع", "label": "payment_problem"}
+{"text": "3ayez ed fa3 cash 3and el estelam msh zaher el option", "label": "payment_problem"}
+{"text": "ana 3ayez a3raf el laptop da feeh kart shasha monfasel wala la2, w el battarya betdoom kam sa3a lama ba3mel 3aleh programming w video editing", "label": "product_question"}
+{"text": "الكرتونة كانت مبلولة وكل اللي جواها باظ", "label": "complaint"}
+{"text": "هل ده الإصدار الجديد ولا القديم؟", "label": "product_question"}
+{"text": "password reset email never arrives, please hlp", "label": "account_locked"}
