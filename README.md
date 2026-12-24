@@ -119,11 +119,3 @@ Set the options at the top of each script before running:
 | `baseline.py` | Scores Gemini |
 | `data/` | Data and label spot check |
 | `logs/`, `results/`, `graphs/` | Run logs, predictions and loss curves |
-
-## Next steps
-
-1. Review the errors and fix any wrong labels.
-2. Add Franco-Arabic examples and hard negatives for `delivery_delay`, `complaint` and `refund`.
-3. Try LoRA rank 32 and Qwen2.5-3B, comparing on validation only.
-4. Fix the number of epochs, retrain on all 551 training-pool examples, and score the test set once for both models.
-5. Publish the adapter and dataset on the Hugging Face Hub.
